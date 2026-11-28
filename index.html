@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Islamic Quiz & Learning - media belajar Pendidikan Agama Islam.">
+  <title>Islamic Quiz & Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda"><span class="brand-mark">☪</span><span>Islamic<span class="brand-light">Learn</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="navMenu">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#materi" class="nav-link">Materi PAI</a>
+      <a href="#kuis" class="nav-link">Kuis</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <span class="eyebrow">MEDIA PEMBELAJARAN PAI</span>
+        <h1>Belajar Islam,<br><em>Membangun Pengetahuan.</em></h1>
+        <p>Pelajari nilai-nilai Islam melalui materi ringkas dan uji pemahamanmu dengan kuis interaktif.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#materi">Mulai Belajar <span>→</span></a>
+          <a class="btn btn-outline" href="#kuis">Coba Kuis</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ornamen geometris Islami dekoratif">
+        <div class="art-circle"><span>۞</span></div>
+        <div class="art-note">Ilmu • Iman • Amal</div>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div>
+        <span class="eyebrow">SELAMAT DATANG</span>
+        <h2>Belajar dengan cara yang lebih mudah</h2>
+      </div>
+      <p>IslamicLearn merupakan media pembelajaran digital untuk membantu mahasiswa memahami materi Pendidikan Agama Islam secara bertahap dan mandiri.</p>
+    </section>
+
+    <section class="section" id="materi">
+      <div class="section-heading">
+        <div><span class="eyebrow">JELAJAHI PENGETAHUAN</span><h2>Materi Pembelajaran</h2></div>
+        <span class="section-count">5 topik pilihan</span>
+      </div>
+      <div class="material-grid" id="materialGrid"></div>
+      <article class="detail-panel" id="materialDetail" hidden>
+        <button class="close-detail" id="closeDetail" aria-label="Tutup materi">×</button>
+        <span class="eyebrow">RINGKASAN MATERI</span>
+        <h3 id="detailTitle"></h3>
+        <div id="detailBody"></div>
+      </article>
+    </section>
+
+    <section class="quiz-section" id="kuis">
+      <div class="section quiz-layout">
+        <div class="quiz-copy">
+          <span class="eyebrow">UJI PEMAHAMANMU</span>
+          <h2>Seberapa jauh kamu memahami materi PAI?</h2>
+          <p>Kerjakan kuis singkat untuk mengukur pemahamanmu. Pilih satu jawaban yang paling tepat pada setiap pertanyaan.</p>
+          <ul class="quiz-benefits"><li>5 pertanyaan pilihan ganda</li><li>Skor langsung ditampilkan</li><li>Pembahasan setiap jawaban</li></ul>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-top"><span id="questionCounter">Pertanyaan 1 dari 5</span><span id="quizPercent">20%</span></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+          <div id="quizContent">
+            <h3 id="questionText"></h3>
+            <div id="answerOptions" class="answer-options"></div>
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+            <button id="nextQuestion" class="btn btn-primary full-width" disabled>Jawaban Selanjutnya →</button>
+          </div>
+          <div id="quizResult" class="quiz-result" hidden>
+            <div class="result-icon">✓</div>
+            <span class="eyebrow">KUIS SELESAI</span>
+            <h3 id="resultScore"></h3>
+            <p id="resultMessage"></p>
+            <p id="resultBreakdown" class="result-breakdown"></p>
+            <button id="restartQuiz" class="btn btn-primary full-width">Ulangi Kuis</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="tentang">
+      <span class="eyebrow">TENTANG WEBSITE</span>
+      <h2>Teknologi untuk mendukung pembelajaran</h2>
+      <p>Website ini dibuat sebagai proyek mata kuliah Pendidikan Agama Islam. Materi disusun sebagai pengantar pembelajaran dan dapat dikembangkan dengan referensi Al-Qur'an, hadis, serta sumber akademik yang tepercaya.</p>
+      <div class="about-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Pendidikan Agama Islam</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#beranda"><span class="brand-mark">☪</span><span>Islamic<span class="brand-light">Learn</span></span></a>
+    <p>Belajar • Memahami • Mengamalkan</p>
+    <small>© <span id="year"></span> Islamic Quiz & Learning — Proyek Pembelajaran PAI</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
